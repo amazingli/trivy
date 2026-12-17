@@ -492,3 +492,7 @@ tool (
 	golang.org/x/tools/cmd/goyacc
 	sigs.k8s.io/kind
 )
+
+// Temporary: AZU-0021 version handling from aquasecurity/trivy-checks#675.
+// Switch back to aquasecurity/trivy-checks once that PR is merged and rebased.
+replace github.com/aquasecurity/trivy-checks => github.com/bryanwahyu/trivy-checks v1.12.2-0.20261128155128-3f455c2849f1
